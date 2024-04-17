@@ -16,4 +16,13 @@ Ao usar o Factory Method, podemos adicionar facilmente novos tipos de telas (por
 
 # Observer
 
-Observer para permitir que a CardapioActivity (observador) seja notificada sobre mudanças no carrinho de compras (observável), representado pela classe CarrinhoObservable.
+O padrão Observer foi implementado para permitir que a CardapioActivity seja notificada sobre mudanças no carrinho de compras representado pela classe CarrinhoObservable.
+
+CarrinhoObservable mantém uma lista de observadores (CarrinhoObserver) e fornece métodos para adicionar e remover observadores. O método notifyObservers é chamado sempre que há uma mudança no carrinho, percorrendo a lista de observadores e chamando o método update de cada um.
+
+A CardapioActivity implementa a interface CarrinhoObserver. No método onCreate, ela se registra como um observador do CarrinhoObservable. Quando um item é adicionado ao carrinho, a CardapioActivity notifica o CarrinhoObservable e passa os itens selecionados. Quando o CarrinhoObservable chama o método update, a CardapioActivity é notificada e cria um intent para iniciar a CarrinhoActivity, passando os itens selecionados como extras.
+
+# Adapter
+
+
+O uso do Adapter com o RecyclerView oferece uma solução mais eficaz, versátil e simples para mostrar listas de dados em aplicativos Android. Isso se traduz em uma experiência do usuário aprimorada e um desempenho geral do aplicativo melhorado.
