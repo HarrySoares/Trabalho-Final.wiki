@@ -22,7 +22,10 @@ CarrinhoObservable mantém uma lista de observadores (CarrinhoObserver) e fornec
 
 A CardapioActivity implementa a interface CarrinhoObserver. No método onCreate, ela se registra como um observador do CarrinhoObservable. Quando um item é adicionado ao carrinho, a CardapioActivity notifica o CarrinhoObservable e passa os itens selecionados. Quando o CarrinhoObservable chama o método update, a CardapioActivity é notificada e cria um intent para iniciar a CarrinhoActivity, passando os itens selecionados como extras.
 
-# Adapter
+# Decorator
+
+O padrão Decorator foi utilizado para adicionar funcionalidades extras aos objetos de comentário dinamicamente em tempo de execução. Isso permite a adição de novas funcionalidades, como marcar comentários como prioritários, sem modificar a implementação das classes base de comentário. Essa abordagem mantém a coesão dos objetos de comentário, oferecendo uma interface transparente para o cliente e promovendo a reutilização de código em diferentes contextos.
 
 
-O uso do Adapter com o RecyclerView oferece uma solução mais eficaz, versátil e simples para mostrar listas de dados em aplicativos Android. Isso se traduz em uma experiência do usuário aprimorada e um desempenho geral do aplicativo melhorado.
+
+
