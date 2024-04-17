@@ -22,6 +22,7 @@ O padrão Observer foi implementado para permitir que a CardapioActivity seja no
 CarrinhoObservable mantém uma lista de observadores (CarrinhoObserver) e fornece métodos para adicionar e remover observadores. O método notifyObservers é chamado sempre que há uma mudança no carrinho, percorrendo a lista de observadores e chamando o método update de cada um.
 
 A CardapioActivity implementa a interface CarrinhoObserver. No método onCreate, ela se registra como um observador do CarrinhoObservable. Quando um item é adicionado ao carrinho, a CardapioActivity notifica o CarrinhoObservable e passa os itens selecionados. Quando o CarrinhoObservable chama o método update, a CardapioActivity é notificada e cria um intent para iniciar a CarrinhoActivity, passando os itens selecionados como extras.
+![](https://github.com/HarrySoares/Trabalho-Final/blob/main/observer.jpeg)
 
 # Decorator
 
