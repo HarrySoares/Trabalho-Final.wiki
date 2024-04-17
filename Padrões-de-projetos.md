@@ -14,6 +14,7 @@ Ao utilizar o padrão Strategy, conseguimos isolar a lógica de cada método de 
  O padrão Factory Method abstrai a criação de objetos, permitindo que o cliente (neste caso, a MainActivity) crie objetos sem precisar saber a lógica específica de criação. Isso promove um baixo acoplamento entre o código cliente e as classes de implementação.
 
 Ao usar o Factory Method, podemos adicionar facilmente novos tipos de telas (por exemplo, uma nova tela de configurações, uma tela de histórico de pedidos, etc.) sem alterar a MainActivity. Cada nova tela teria sua própria fábrica concreta que implementa a interface TelaFactory, adicionando uma nova classe e sem modificar o código existente.
+
 ![](https://github.com/HarrySoares/Trabalho-Final/blob/main/factory.jpeg)
 
 # Observer
@@ -29,6 +30,11 @@ A CardapioActivity implementa a interface CarrinhoObserver. No método onCreate,
 
 O padrão Decorator foi utilizado para adicionar funcionalidades extras aos objetos de comentário dinamicamente em tempo de execução. Isso permite a adição de novas funcionalidades, como marcar comentários como prioritários, sem modificar a implementação das classes base de comentário. Essa abordagem mantém a coesão dos objetos de comentário, oferecendo uma interface transparente para o cliente e promovendo a reutilização de código em diferentes contextos.
 ![](https://github.com/HarrySoares/Trabalho-Final/blob/main/decorator.jpeg)
+
+# Adapter
+
+O padrão Adapter com o RecyclerView foi utilizado para exibir listas de dados de forma eficiente e flexível em um aplicativo Android. Isso resultou em uma melhor experiência do usuário e desempenho geral do aplicativo, aproveitando as vantagens de reutilização de views, desempenho aprimorado, facilidade de implementação, flexibilidade e funcionalidades adicionais oferecidas por esse padrão.
+![](https://github.com/HarrySoares/Trabalho-Final/blob/main/adapter.jpeg)
 
 
 
