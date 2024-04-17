@@ -7,6 +7,7 @@ Nesse trabalho implementamos alguns padrões de projetos, com cada um com sua de
  O padrão Strategy permite definir uma família de algoritmos, encapsule cada um deles e os torne intercambiáveis. No nosso caso, cada método de pagamento (PagamentoPix, PagamentoCartao, PagamentoPayPal e PagamentoCartaoDebito) representa um algoritmo específico para processar o pagamento, e a classe PagamentoActivity utiliza esses algoritmos de forma intercambiável, dependendo da opção selecionada pelo usuário.
 
 Ao utilizar o padrão Strategy, conseguimos isolar a lógica de cada método de pagamento em classes separadas, tornando o código mais modular e fácil de entender. Além disso, conseguimos adicionar novos métodos de pagamento sem modificar o código existente na PagamentoActivity, apenas criando novas classes que implementam a interface Pagamento (ou qualquer interface que você tenha definido para representar os métodos de pagamento).
+![](https://github.com/HarrySoares/Trabalho-Final/blob/main/strategy.jpeg)
 
 # Factory
 
