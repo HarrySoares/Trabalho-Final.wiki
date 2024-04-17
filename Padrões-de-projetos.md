@@ -25,7 +25,7 @@ A CardapioActivity implementa a interface CarrinhoObserver. No método onCreate,
 # Decorator
 
 O padrão Decorator foi utilizado para adicionar funcionalidades extras aos objetos de comentário dinamicamente em tempo de execução. Isso permite a adição de novas funcionalidades, como marcar comentários como prioritários, sem modificar a implementação das classes base de comentário. Essa abordagem mantém a coesão dos objetos de comentário, oferecendo uma interface transparente para o cliente e promovendo a reutilização de código em diferentes contextos.
-
+![](https://github.com/HarrySoares/Trabalho-Final/blob/main/decorator.jpeg)
 
 
 
