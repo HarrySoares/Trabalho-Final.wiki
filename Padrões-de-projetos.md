@@ -14,6 +14,7 @@ Ao utilizar o padrão Strategy, conseguimos isolar a lógica de cada método de 
  O padrão Factory Method abstrai a criação de objetos, permitindo que o cliente (neste caso, a MainActivity) crie objetos sem precisar saber a lógica específica de criação. Isso promove um baixo acoplamento entre o código cliente e as classes de implementação.
 
 Ao usar o Factory Method, podemos adicionar facilmente novos tipos de telas (por exemplo, uma nova tela de configurações, uma tela de histórico de pedidos, etc.) sem alterar a MainActivity. Cada nova tela teria sua própria fábrica concreta que implementa a interface TelaFactory, adicionando uma nova classe e sem modificar o código existente.
+![](https://github.com/HarrySoares/Trabalho-Final/blob/main/factory.jpeg)
 
 # Observer
 
